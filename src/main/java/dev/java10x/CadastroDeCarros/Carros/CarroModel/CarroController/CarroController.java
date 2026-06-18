@@ -1,4 +1,4 @@
-package dev.java10x.CadastroDeCarros.Controller;
+package dev.java10x.CadastroDeCarros.Carros.CarroModel.CarroController;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

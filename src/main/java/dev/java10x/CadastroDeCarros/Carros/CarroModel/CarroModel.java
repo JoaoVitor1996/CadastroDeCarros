@@ -1,4 +1,4 @@
-package dev.java10x.CadastroDeCarros.CarroModel;
+package dev.java10x.CadastroDeCarros.Carros.CarroModel;
 
 import jakarta.persistence.*;
 
@@ -16,7 +16,7 @@ public class CarroModel {
 
     private String modelo;
 
-    @Column(unique = true)
+   wq
     private String placa;
 
     private String cor
